@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore hair, braiding, nail, skin and bridal services at Ahbey Senior Salon.">
+    <meta name="theme-color" content="#ffffff">
+    <title>Our Services | Ahbey Senior Salon</title>
+    <link rel="icon" type="image/jpeg" href="../media/1000064161.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/shared.css">
+    <link rel="stylesheet" href="../styles/services.css">
+    <script src="../behaviour/shared.js" defer></script>
+    <script src="../behaviour/services.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Ahbey Senior Salon home"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Ahbey <span>Senior Salon</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open navigation menu</span><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="services.html" aria-current="page">Services</a><a href="about.html">About</a><a href="booking.html">Booking</a><a href="contact.html">Contact</a><a class="button button-small" href="booking.html">Book appointment <span aria-hidden="true">↗</span></a></nav>
+    </div></header>
+    <!-- Service cards are filterable by category with the page-specific script. -->
+    <main id="main">
+      <section class="page-hero"><div class="container"><p class="eyebrow">The Ahbey experience</p><h1>Find your feel-good <em>ritual.</em></h1><p class="lead">From a fresh new look to a little well-earned me-time, enjoy expert care thoughtfully tailored to you.</p></div></section>
+      <section class="services-section section-pad">
+        <div class="container">
+          <div class="services-heading"><div><p class="eyebrow">Care, your way</p><h2 class="section-title">Our services</h2></div><p>Every visit starts with a conversation. We’ll help you choose the right treatment, products, and finish for your needs.</p></div>
+          <div class="service-filters" role="group" aria-label="Filter services">
+            <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">All services</button>
+            <button type="button" class="filter-button" data-filter="grooming" aria-pressed="false">Cuts &amp; fades</button>
+            <button type="button" class="filter-button" data-filter="braids" aria-pressed="false">Braids</button>
+            <button type="button" class="filter-button" data-filter="hair" aria-pressed="false">Styling</button>
+            <button type="button" class="filter-button" data-filter="nails" aria-pressed="false">Nails</button>
+            <button type="button" class="filter-button" data-filter="care" aria-pressed="false">Personal care</button>
+          </div>
+          <p class="filter-result" id="filter-result" aria-live="polite">Showing all 5 services</p>
+          <div class="service-grid" id="service-grid">
+            <article class="service-card" data-category="grooming"><span class="service-number">01</span><span class="service-icon" aria-hidden="true">✳</span><h3>Precision haircuts &amp; fades</h3><p>Sharp fades, clean lines, and considered cuts shaped to suit your style and features.</p><div class="service-foot"><span>See price list below</span><a href="booking.html" aria-label="Book a precision haircut or fade">Book <span aria-hidden="true">↗</span></a></div></article>
+            <article class="service-card" data-category="braids"><span class="service-number">02</span><span class="service-icon" aria-hidden="true">〰</span><h3>Braiding &amp; cornrows</h3><p>Carefully crafted cornrows, braids, and protective styles, finished with attention to detail.</p><div class="service-foot"><span>See price list below</span><a href="booking.html" aria-label="Book braiding or cornrows">Book <span aria-hidden="true">↗</span></a></div></article>
+            <article class="service-card" data-category="hair"><span class="service-number">03</span><span class="service-icon" aria-hidden="true">✧</span><h3>Hair styling</h3><p>Everyday grooming and occasion styling, finished with a little extra care.</p><div class="service-foot"><span>See price list below</span><a href="booking.html" aria-label="Book hair styling">Book <span aria-hidden="true">↗</span></a></div></article>
+            <article class="service-card" data-category="nails"><span class="service-number">04</span><span class="service-icon" aria-hidden="true">◇</span><h3>Manicure &amp; pedicure</h3><p>A restorative nail-care ritual, a flawless finish, and a moment to truly unwind.</p><div class="service-foot"><span>See price list below</span><a href="booking.html" aria-label="Book manicure and pedicure">Book <span aria-hidden="true">↗</span></a></div></article>
+            <article class="service-card" data-category="care"><span class="service-number">05</span><span class="service-icon" aria-hidden="true">✧</span><h3>Facials &amp; personal care</h3><p>Refresh with attentive personal care in a calm, welcoming salon environment.</p><div class="service-foot"><span>See price list below</span><a href="booking.html" aria-label="Book personal care">Book <span aria-hidden="true">↗</span></a></div></article>
+          </div>
+          <p class="price-note">Prices below apply to all services available through the booking form.</p>
+        </div>
+      </section>
+      <section class="service-pricing section-pad" aria-labelledby="service-pricing-title">
+        <div class="container">
+          <div class="pricing-heading"><div><p class="eyebrow">Clear, upfront rates</p><h2 class="section-title" id="service-pricing-title">Service prices</h2></div><p>Choose a service and request your preferred appointment time.</p></div>
+          <div class="service-price-grid">
+            <article class="service-price-card"><span class="service-price-number">01</span><h3>Precision haircut &amp; fade</h3><div class="service-price-row"><strong>Sh 10,000</strong><a href="booking.html" aria-label="Book a precision haircut or fade">Book <span aria-hidden="true">↗</span></a></div></article>
+            <article class="service-price-card"><span class="service-price-number">02</span><h3>Braiding &amp; cornrows</h3><div class="service-price-row"><strong>Sh 70,000</strong><a href="booking.html" aria-label="Book braiding or cornrows">Book <span aria-hidden="true">↗</span></a></div></article>
+            <article class="service-price-card"><span class="service-price-number">03</span><h3>Hair styling</h3><div class="service-price-row"><strong>Sh 5,000</strong><a href="booking.html" aria-label="Book hair styling">Book <span aria-hidden="true">↗</span></a></div></article>
+            <article class="service-price-card"><span class="service-price-number">04</span><h3>Manicure &amp; pedicure</h3><div class="service-price-row"><strong>Sh 10,000</strong><a href="booking.html" aria-label="Book manicure and pedicure">Book <span aria-hidden="true">↗</span></a></div></article>
+            <article class="service-price-card"><span class="service-price-number">05</span><h3>Facials &amp; personal care</h3><div class="service-price-row"><strong>Sh 5,000</strong><a href="booking.html" aria-label="Book personal care">Book <span aria-hidden="true">↗</span></a></div></article>
+          </div>
+        </div>
+      </section>
+      <section class="client-reviews section-pad" aria-labelledby="client-reviews-title">
+        <div class="container">
+          <div class="reviews-heading"><div><p class="eyebrow">Kind words, lovely people</p><h2 class="section-title" id="client-reviews-title">What Our Clients <em>Say</em></h2></div><p>Every visit is personal. Here’s what our guests have to say about their Ahbey experience.</p></div>
+          <div class="client-review-grid">
+            <article class="client-review-card">
+              <div class="client-photo-wrap"><img src="../media/1000064159.jpg" alt="Ahbey guest portrait"><span class="verified-badge" aria-label="Client review"><span aria-hidden="true">“</span></span></div>
+              <div class="client-review-copy"><p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>“Walking into Ahbey Senior Salon reminded me that taking care of yourself isn't a luxury—it's how you renew your confidence for every room you enter.”</blockquote><div class="review-author"><strong>Elisha</strong><span>Ahbey guest</span></div></div>
+            </article>
+            <article class="client-review-card">
+              <div class="client-photo-wrap"><img src="../media/1000064190.jpg" alt="Ahbey guest seated in the salon chair"><span class="verified-badge" aria-label="Client review"><span aria-hidden="true">“</span></span></div>
+              <div class="client-review-copy"><p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>“One visit changed how I carry myself every day. When your look is sharp and the atmosphere uplifts you, you step out ready to conquer your goals.”</blockquote><div class="review-author"><strong>Godwin</strong><span>Ahbey guest</span></div></div>
+            </article>
+            <article class="client-review-card">
+              <div class="client-photo-wrap"><img src="../media/1000064147.jpg" alt="Ahbey guest with a fresh haircut"><span class="verified-badge" aria-label="Client review"><span aria-hidden="true">“</span></span></div>
+              <div class="client-review-copy"><p class="review-stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>“Great grooming does more than polish your appearance—it lifts your spirit. Ahbey Senior Salon turns an ordinary day into a fresh start.”</blockquote><div class="review-author"><strong>Arthur</strong><span>Ahbey guest</span></div></div>
+            </article>
+          </div>
+          <p class="review-photo-note">Photos from recent visits at Ahbey Senior Salon.</p>
+        </div>
+      </section>
+      <section class="service-promise"><div class="container promise-inner"><div><p class="eyebrow eyebrow-light">Ahbey · For the best services</p><h2>Make room for <em>yourself.</em></h2></div><div class="promise-right"><p>Find us in Ssonde, Namugongo, and ask our team about service availability and pricing.</p><span class="hours-pill">General hours · 09:00 – 21:30</span></div></div></section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Ahbey <span>Senior Salon</span></span></a><p>Where timeless beauty meets expert care.<br>Come for a little you-time.</p></div>
+      <div class="footer-links"><h3>Explore</h3><a href="services.html">Services</a><a href="about.html">Our story</a><a href="booking.html">Book an appointment</a><a href="contact.html">Contact &amp; location</a></div>
+      <div class="footer-links"><h3>Visit Ahbey</h3><a href="tel:+256743166533">+256 743 166533</a><a class="footer-email-link" href="mailto:sirahbeysenior999@gmail.com?subject=Ahbey%20Senior%20Salon%20Enquiry" title="Email Ahbey Senior Salon" aria-label="Email Ahbey Senior Salon at sirahbeysenior999@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>www.sirahbeysenior999@gmail.com</a><a class="footer-map-link" href="https://goo.gl/maps/uVMX1AW7Z2BZo8o39?g_st=aw" target="_blank" rel="noopener noreferrer">Ssonde, Namugongo · Directions ↗</a><span>General hours · 09:00 – 21:30</span></div>
+      <div class="footer-hours"><h3>Weekly hours</h3><dl class="weekly-hours"><div><dt>Mon</dt><dd>09:00–21:30</dd></div><div class="closed-day"><dt>Tue</dt><dd>Closed</dd></div><div><dt>Wed</dt><dd>09:00–09:30</dd></div><div><dt>Thu</dt><dd>09:00–21:30</dd></div><div><dt>Fri</dt><dd>09:00–21:30</dd></div><div><dt>Sat</dt><dd>09:00–21:30</dd></div><div><dt>Sun</dt><dd>09:00–21:30</dd></div></dl></div>
+      <div class="footer-social"><h3>Follow along</h3><div><a href="https://www.instagram.com/ahbeysenior/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @ahbeysenior"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-fill" cx="18" cy="6.5" r="1"/></svg><span>@ahbeysenior</span></a><a href="https://www.tiktok.com/@ahbeysenioruganda" target="_blank" rel="noopener noreferrer" aria-label="TikTok @ahbeysenioruganda"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 3h3c.2 2.2 1.4 3.8 3.5 4.5v3.1a9 9 0 0 1-3.5-1.3v6.2a6.5 6.5 0 1 1-6.5-6.5h.8v3.3h-.8a3.2 3.2 0 1 0 3.2 3.2V3z"/></svg><span>@ahbeysenioruganda</span></a></div><small>Find your next feel-good moment.</small></div>
+    </div><div class="container footer-bottom"><span>© <span data-current-year>2026</span> Ahbey Senior Salon. All rights reserved.</span><a href="#main">Back to top ↑</a><span>Made with care, for you.</span></div></footer>
+  </body>
+</html>
+
+

@@ -1,0 +1,81 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Request your visit to Ahbey in Ssonde, Namugongo. Choose your service, date and time within the weekly opening schedule.">
+    <meta name="theme-color" content="#ffffff">
+    <title>Book an Appointment | Ahbey Senior Salon</title>
+    <link rel="icon" type="image/jpeg" href="../media/1000064161.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/shared.css">
+    <link rel="stylesheet" href="../styles/booking.css">
+    <script src="../behaviour/shared.js" defer></script>
+    <script src="../behaviour/booking.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Ahbey Senior Salon home"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Ahbey <span>Senior Salon</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open navigation menu</span><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="booking.html" aria-current="page">Booking</a><a href="contact.html">Contact</a><a class="button button-small" href="booking.html">Book appointment <span aria-hidden="true">↗</span></a></nav>
+    </div></header>
+    <!-- Netlify Forms receives booking requests after the site is deployed. -->
+    <main id="main">
+      <section class="page-hero"><div class="container"><p class="eyebrow">Your chair is waiting</p><h1>A little time<br>for <em>yourself.</em></h1><p class="lead">Tell us what you have in mind. Share your preferred service and visit time, and our team will be in touch to confirm.</p><span class="hours-pill">General operating window · 09:00 – 21:30</span></div></section>
+      <section class="booking-section section-pad"><div class="container booking-layout">
+        <aside class="booking-aside"><p class="eyebrow eyebrow-light">Make it your moment</p><h2>Feel at ease<br>from the <em>first hello.</em></h2><p>We’re happy to help you choose the right service. Add any details that will help us prepare for your visit.</p><div class="booking-aside-detail"><span aria-hidden="true">⌖</span><div><strong>Find Ahbey</strong><span>Ssonde, Namugongo</span><a class="aside-landmark-link" href="https://goo.gl/maps/uVMX1AW7Z2BZo8o39?g_st=aw" target="_blank" rel="noopener noreferrer">Get directions ↗</a></div></div><div class="booking-aside-detail"><span aria-hidden="true">☎</span><div><strong>Rather speak with us?</strong><a href="tel:+256743166533">+256 743 166533</a></div></div><div class="booking-schedule"><h3>Weekly appointment hours</h3><dl class="weekly-hours"><div><dt>Monday</dt><dd>09:00 – 21:30</dd></div><div class="closed-day"><dt>Tuesday</dt><dd>Closed</dd></div><div><dt>Wednesday</dt><dd>09:00 – 09:30</dd></div><div><dt>Thursday</dt><dd>09:00 – 21:30</dd></div><div><dt>Friday</dt><dd>09:00 – 21:30</dd></div><div><dt>Saturday</dt><dd>09:00 – 21:30</dd></div><div><dt>Sunday</dt><dd>09:00 – 21:30</dd></div></dl><p>General hours are 09:00 – 21:30. Tuesday is closed; Wednesday hours are 09:00–09:30 only.</p></div><a class="aside-link" href="contact.html">Visit our contact page <span aria-hidden="true">→</span></a></aside>
+        <form class="booking-form" id="bookings" name="client" method="POST" action="/" data-netlify="true" data-netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="client">
+          <p hidden><label>Leave this field empty: <input name="bot-field"></label></p>
+          <div class="form-heading">
+            <span class="form-heading-icon" aria-hidden="true">✧</span>
+            <div><p class="eyebrow">A little time for you</p><h2>Let’s plan your visit</h2><p>Share a few details and we’ll be in touch to confirm.</p></div>
+            <span class="required-note"><span aria-hidden="true">*</span> Required</span>
+          </div>
+          <section class="form-section" aria-labelledby="guest-details-title">
+            <div class="form-section-heading"><span>01</span><h3 id="guest-details-title">Your details</h3></div>
+            <div class="form-grid">
+              <label>Full name <span aria-hidden="true">*</span><input name="name" type="text" autocomplete="name" placeholder="e.g. Ama Mensah" required minlength="2"></label>
+              <label>Email address <span aria-hidden="true">*</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+              <label>Phone number <span aria-hidden="true">*</span><input name="phone" type="tel" autocomplete="tel" placeholder="+256 743 166533" required minlength="7"></label>
+            </div>
+          </section>
+          <section class="form-section" aria-labelledby="appointment-details-title">
+            <div class="form-section-heading"><span>02</span><h3 id="appointment-details-title">Your appointment</h3></div>
+            <div class="form-grid">
+              <label>Service <span aria-hidden="true">*</span><select name="service" required><option value="">Choose a service</option><option>Precision haircut &amp; fade</option><option>Braiding &amp; cornrows</option><option>Hair styling</option><option>Manicure &amp; pedicure</option><option>Facials &amp; personal care</option></select></label>
+              <label>Preferred stylist<select name="stylist"><option>First available</option><option>Senior stylist</option></select></label>
+              <label>Preferred date <span aria-hidden="true">*</span><input name="date" type="date" required></label>
+              <label>Preferred time <span aria-hidden="true">*</span><select name="time" required disabled><option value="">Choose a date first</option></select><small class="time-note" id="time-note">Choose a date to see available appointment times.</small></label>
+            </div>
+          </section>
+          <label class="notes-label">Anything else we should know? <span class="optional">(optional)</span><textarea name="notes" rows="4" placeholder="Your inspiration, preferences, or any questions"></textarea></label>
+          <p class="hours-note"><span class="hours-note-icon" aria-hidden="true">◷</span><span>General hours are <strong>09:00 – 21:30</strong>; appointment times follow the weekly schedule. Tuesday is closed and Wednesday is 09:00–09:30.</span></p>
+          <button class="button form-submit" type="submit">Send appointment request <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <p class="form-disclaimer">Your request will be sent securely through Netlify Forms. You can view submissions in your Netlify site dashboard.</p>
+        </form>
+        <dialog class="submission-dialog" id="submission-dialog" aria-labelledby="submission-dialog-title">
+          <div class="submission-dialog-content">
+            <span class="submission-dialog-icon" aria-hidden="true">✓</span>
+            <h2 id="submission-dialog-title">Appointment request sent</h2>
+            <p>Your details have been sent to Ahbey Senior Salon. Please come at your preferred time to avoid inconvenience. Thank you!</p>
+            <form method="dialog"><button class="button button-small" type="submit">Close</button></form>
+          </div>
+        </dialog>
+      </div></section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Ahbey <span>Senior Salon</span></span></a><p>Where timeless beauty meets expert care.<br>Come for a little you-time.</p></div>
+      <div class="footer-links"><h3>Explore</h3><a href="services.html">Services</a><a href="about.html">Our story</a><a href="booking.html">Book an appointment</a><a href="contact.html">Contact &amp; location</a></div>
+      <div class="footer-links"><h3>Visit Ahbey</h3><a href="tel:+256743166533">+256 743 166533</a><a class="footer-email-link" href="mailto:sirahbeysenior999@gmail.com?subject=Ahbey%20Senior%20Salon%20Enquiry" title="Email Ahbey Senior Salon" aria-label="Email Ahbey Senior Salon at sirahbeysenior999@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>www.sirahbeysenior999@gmail.com</a><a class="footer-map-link" href="https://goo.gl/maps/uVMX1AW7Z2BZo8o39?g_st=aw" target="_blank" rel="noopener noreferrer">Ssonde, Namugongo · Directions ↗</a><span>General hours · 09:00 – 21:30</span></div>
+      <div class="footer-hours"><h3>Weekly hours</h3><dl class="weekly-hours"><div><dt>Mon</dt><dd>09:00–21:30</dd></div><div class="closed-day"><dt>Tue</dt><dd>Closed</dd></div><div><dt>Wed</dt><dd>09:00–09:30</dd></div><div><dt>Thu</dt><dd>09:00–21:30</dd></div><div><dt>Fri</dt><dd>09:00–21:30</dd></div><div><dt>Sat</dt><dd>09:00–21:30</dd></div><div><dt>Sun</dt><dd>09:00–21:30</dd></div></dl></div>
+      <div class="footer-social"><h3>Follow along</h3><div><a href="https://www.instagram.com/ahbeysenior/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @ahbeysenior"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-fill" cx="18" cy="6.5" r="1"/></svg><span>@ahbeysenior</span></a><a href="https://www.tiktok.com/@ahbeysenioruganda" target="_blank" rel="noopener noreferrer" aria-label="TikTok @ahbeysenioruganda"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 3h3c.2 2.2 1.4 3.8 3.5 4.5v3.1a9 9 0 0 1-3.5-1.3v6.2a6.5 6.5 0 1 1-6.5-6.5h.8v3.3h-.8a3.2 3.2 0 1 0 3.2 3.2V3z"/></svg><span>@ahbeysenioruganda</span></a></div><small>Find your next feel-good moment.</small></div>
+    </div><div class="container footer-bottom"><span>© <span data-current-year>2026</span> Ahbey Senior Salon. All rights reserved.</span><a href="#main">Back to top ↑</a><span>Made with care, for you.</span></div></footer>
+  </body>
+</html>
+
+

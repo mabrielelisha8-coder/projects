@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/structure/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/:page.html"
+  to = "/structure/:page.html"
+  status = 200
